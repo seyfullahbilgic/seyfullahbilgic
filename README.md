@@ -1,12 +1,20 @@
 # Seyfullah Bilgiç
 
-**DevOps & IT Infrastructure Specialist**
+**Systems, Network & DevOps Specialist**
 
-I build and troubleshoot infrastructure across Linux, Kubernetes, containers, networking and observability. My background in IT operations, systems administration, virtualization and enterprise networks informs how I approach reliability, incident investigation and the handoff from development to operations.
+I have seven years of experience in enterprise IT, covering Windows and Linux systems, network operations, infrastructure security, and cloud services. My work includes Active Directory and Group Policy, Microsoft 365 and Azure administration, FortiGate and site-to-site VPNs, VMware virtualization, and Veeam backup and restore testing.
 
-My most recent role was Systems Specialist | DevOps at Bimser, where I worked on Kubernetes deployments, configuration and troubleshooting for the Synergy Low Code Platform. That role ended on November 26, 2026.
+At Bimser, I worked on Microsoft 365, Azure, and enterprise systems and networks. I also contributed to more than 50 Kubernetes deployments and version upgrades of the Synergy Low Code Platform, with hands-on work in Helm, Terraform, and observability.
 
-## DevOps portfolio
+## Enterprise IT case studies
+
+| Case study | What it covers |
+| --- | --- |
+| [Active Directory & Group Policy](https://seyfullahbilgic.com/projects.html?project=active-directory-altyapisi-kurulumu) | Windows Server, user and group access, Group Policy, and DNS troubleshooting |
+| [FortiGate VPN & Network Segmentation](https://seyfullahbilgic.com/projects.html?project=ag-guvenligi-site-to-site-vpn) | Branch connectivity, firewall policies, and network segmentation |
+| [Veeam Backup & Restore Testing](https://seyfullahbilgic.com/projects.html?project=yedekleme-felaket-kurtarma-stratejisi) | Backup monitoring, restore validation, and disaster recovery preparation |
+
+## Infrastructure & DevOps labs
 
 | Repository | What it demonstrates |
 | --- | --- |
